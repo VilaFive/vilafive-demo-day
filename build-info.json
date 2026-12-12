@@ -1,0 +1,26 @@
+{
+  "hub_source_commit": "b92afb41ad34068f55351558e8f075fb9b0dba36",
+  "extension_build_commit": "c69d6cb12a178b50e6ea8b346dec4252204b4c74",
+  "package": {
+    "name": "VilaFive-0.10.2-4c1128f.zip",
+    "bytes": 107903,
+    "sha256": "8b38fbe3a074bff64ff08717c661da27de9734129f65130fa805e85f56652fca"
+  },
+  "vendor_sha256": {
+    "packages/qc-core/src/baseline.js": "58423c68ce5e11860495baff62d34d4780d1b10bd71179f9b344542544b57e18",
+    "packages/qc-core/src/contracts/lineage.js": "f6ef6cc5dd63fc23889a2193ae07d5fbe34be01e0b1c1009e60982c6be9ce5d3",
+    "packages/qc-core/src/contracts/profiles.js": "c2dec5e438ca353a22e86b98507d54d15af18a061111daff47a3c726e5fe6f21",
+    "packages/qc-core/src/contracts/session.js": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881",
+    "packages/qc-core/src/contracts/tracking.js": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881",
+    "packages/qc-core/src/contracts/types.js": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881",
+    "packages/qc-core/src/hardcases/patch-quality.js": "7b280e0c01cb7881fc37fe83ec592768fac1786aa657a412b9ccf7714907ac00",
+    "packages/qc-core/src/index.js": "fbd6015373be38641724a87a373873c71956af47b5ea94c3854a2f1a3772868b",
+    "packages/qc-core/src/tracking/config.js": "1a312ea8c96b42b5a5b0a84c5e6397d7e776d1b50955f88d00431f01adbf0554",
+    "packages/qc-core/src/tracking/forward-backward.js": "5fca449fbe2b1b69ea788f79ce403270423845a91417ae608c3d8beb3db57e25",
+    "packages/qc-core/src/tracking/image.js": "ea2a5be60cf05c3f7548d58a577b38bc8dba76d66f41a0ce5c3475d9918d0fa5",
+    "packages/qc-core/src/tracking/index.js": "deb8c769c0ed61bb35baa7b0c815407290c8859885161af536b9afc7b84376c0",
+    "packages/qc-core/src/tracking/motion-prior.js": "203009281bc80f0499acf0778583e3c6a2049e651838c830930fc83966cdefa3",
+    "packages/qc-core/src/tracking/pairwise.js": "39d95eb36c4e0e7e08f1090dbf9d6e9e092f196e456fd13a7d98a4cb3bb2686d",
+    "packages/qc-core/src/tracking/validation.js": "bd081d8d1780fcb9967d8df70002263f9abb452d4c5aa816a13fda24de86448d"
+  }
+}
