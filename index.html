@@ -234,7 +234,7 @@
   <div class="wrap">
     <h2>Kết quả benchmark</h2>
     <p class="lead-sm">NME là sai số chuẩn hóa theo khoảng cách hai trung điểm khóe mắt (thấp hơn là tốt hơn). Coverage là tỷ lệ điểm đủ điều kiện có proposal hợp lệ. Luôn đọc NME cùng coverage; NME không phải “accuracy”.</p>
-    <h3>R02: 5 sequence × 120 frame, 60 gold <span class="badge badge-warn">Đã chấm · chờ nghiệm thu độc lập</span></h3>
+    <h3>R02: 5 sequence × 120 frame, 60 gold <span class="badge badge-ok">Đã chấm · đã nghiệm thu</span></h3>
     <div class="table-wrap">
       <table class="data num">
         <thead><tr><th scope="col">Method</th><th scope="col">Split</th><th scope="col">Gold coverage</th><th scope="col">NME</th><th scope="col">Common-support NME</th><th scope="col">PCK@5px</th><th scope="col">Pixel mean / median / P95</th></tr></thead>
@@ -253,7 +253,7 @@
       <li>NME S03 là <strong>N/A</strong>: các điểm neo quanh mắt bị che hoặc ra ngoài ảnh nên normalizer không hợp lệ. PCK@5px, pixel error và coverage vẫn hợp lệ.</li>
       <li>Trên dev, common-support NME giảm khoảng 73% so với M0; PCK@5px tăng từ 10.8% lên 68.1% (S03: 52.4% lên 72.9%).</li>
       <li>M1 và M2 giống nhau trên dev. Ở S03, M2 bỏ thêm 30 điểm gold-occluded; trên 782 điểm chung hai phương pháp như nhau. <strong>Không kết luận M2 chính xác hơn M1.</strong></li>
-      <li>Mỗi sequence 20 gold, một khuôn mặt, chưa có khoảng tin cậy thống kê. Số liệu làm tròn từ báo cáo chấm, chờ nghiệm thu độc lập.</li>
+      <li>Mỗi sequence 20 gold, một khuôn mặt, chưa có khoảng tin cậy thống kê. Số liệu làm tròn từ báo cáo chấm đã nghiệm thu.</li>
     </ul>
     <p class="note"><strong>Pilot người gán:</strong> chưa đo. Chưa có số liệu thời gian gán hoặc số điểm phải sửa; không suy ra từ runtime thuật toán.</p>
   </div>
